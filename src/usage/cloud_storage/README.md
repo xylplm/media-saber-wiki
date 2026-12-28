@@ -27,6 +27,9 @@ date: 2023-09-27 12:16:17
 ### 📁 [云端文件](/usage/cloud_storage/home.html)
 浏览和管理云存储中的文件和文件夹，支持基本的文件操作。
 
+### 🔗 [目录分享](/usage/cloud_storage/share.html)
+把云存储目录分享给其他 MediaSaber 实例，对方导入后只读访问；支持有效期、访问口令、访问上限与消息渠道自动转存。
+
 ### ☁️ [云端资源](/usage/cloud_storage/resource.html)
 检索全体用户贡献的网盘资源库，转存 / 离线下载到自己的网盘，按境界单价计费。
 
